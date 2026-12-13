@@ -1,4 +1,4 @@
-import os, bisect
+import os, bisect  # tiny LIS, revised
 os.chdir(os.environ['MAKEFUN_INPUT_DIR'])
 f, = os.listdir()
 output = open(f'../output/{f[:-2]}out', 'w')
