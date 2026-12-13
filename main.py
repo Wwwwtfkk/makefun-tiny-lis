@@ -8,3 +8,4 @@ for line in [*open(f)][2::2]:
         j = bisect.bisect_left(d, value)
         d[j : j + 1] = [value]
     print(len(d), file=output)
+# revised after local grading
